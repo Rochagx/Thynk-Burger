@@ -53,4 +53,4 @@ node app.js
 ## Uso
 
 - Após iniciar tanto o backend quanto o frontend, abra um navegador e acesse `http://localhost:3000`
-- Use a interface para fazer pedidos e gerenciar o sistema
+- Use a interface para fazer pedidos e gerenciar o sistema.
